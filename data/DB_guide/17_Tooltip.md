@@ -3,8 +3,9 @@
 DB 등록: 3차
 담당자: Lani
 분류: 03. Component
-작업: 2026년 11월 19일 오후 2:33
+작업: 2026년 11월 20일 오후 5:40
 작업상태: 1차 완료
+하위 항목: Standard Tooltip (https://app.notion.com/p/Standard-Tooltip-41e159291832805096f1f86085da30ca?pvs=21), Label Tooltip (https://app.notion.com/p/Label-Tooltip-41e15929183280d1ba56e3641d6583cf?pvs=21), Meta Tooltip (https://app.notion.com/p/Meta-Tooltip-41e15929183280acb72ad9debe3d3009?pvs=21), Bubble Tooltip (https://app.notion.com/p/Bubble-Tooltip-41e159291832807288ccffed0821dfc7?pvs=21)
 
 # Tooltip (툴팁)
 
@@ -17,17 +18,17 @@ DB 등록: 3차
 
 ### 0.2. 타입 목록
 
-- Standard: 제목과 본문 항목을 담는 기본 툴팁
-- Label: 짧은 본문 텍스트로 구성된 툴팁
-- Meta: 항목명과 오른쪽 정렬 데이터로 구성된 툴팁
-- Bubble: 라벨과 보조 설명을 담는 말풍선 툴팁
+- Standard Tooltip: 제목과 본문 항목을 담는 기본 툴팁
+- Label Tooltip: 짧은 본문 텍스트로 구성된 툴팁
+- Meta Tooltip: 항목명과 오른쪽 정렬 데이터로 구성된 툴팁
+- Bubble Tooltip: 라벨과 보조 설명을 담는 말풍선 툴팁
 
 ### 0.3. 검색 키워드
 
-- Standard: `기본 툴팁`, `Standard A`, `Standard B`, `본문 항목`
-- Label: `텍스트 툴팁`, `짧은 안내`, `라벨`
-- Meta: `항목별 정보`, `금액`, `오른쪽 정렬 데이터`
-- Bubble: `말풍선`, `보조 설명`, `꼬리 위치`
+- Standard Tooltip: `기본 툴팁`, `Standard A`, `Standard B`, `본문 항목`
+- Label Tooltip: `텍스트 툴팁`, `짧은 안내`, `라벨`
+- Meta Tooltip: `항목별 정보`, `금액`, `오른쪽 정렬 데이터`
+- Bubble Tooltip: `말풍선`, `보조 설명`, `꼬리 위치`
 
 ---
 
@@ -51,7 +52,7 @@ DB 등록: 3차
 
 - status: MUST
     
-    content: 이 문서에 포함한 Standard, Label, Meta, Bubble은 SEC 전용으로 사용합니다.
+    content: 이 문서에 포함한 Standard Tooltip, Label Tooltip, Meta Tooltip, Bubble Tooltip은 SEC 전용으로 사용합니다.
     
 - status: MUST
     
@@ -72,14 +73,14 @@ DB 등록: 3차
 
 ### 2.2. 타입 선택 기준
 
-- Standard: 제목과 본문을 함께 제공하거나 본문을 항목으로 나누어 설명할 때 사용합니다.
-- Label: 요소의 의미나 짧은 안내를 간단한 텍스트로 제공할 때 사용합니다.
-- Meta: 항목별 명칭과 금액 등의 데이터를 함께 확인해야 할 때 사용합니다.
-- Bubble: 관련 요소를 말풍선으로 가리켜 짧은 안내나 보충 설명을 제공할 때 사용합니다.
+- Standard Tooltip: 제목과 본문을 함께 제공하거나 본문을 항목으로 나누어 설명할 때 사용합니다.
+- Label Tooltip: 요소의 의미나 짧은 안내를 간단한 텍스트로 제공할 때 사용합니다.
+- Meta Tooltip: 항목별 명칭과 금액 등의 데이터를 함께 확인해야 할 때 사용합니다.
+- Bubble Tooltip: 관련 요소를 말풍선으로 가리켜 짧은 안내나 보충 설명을 제공할 때 사용합니다.
 
 ### 2.3. 타입별 사용 규칙
 
-#### 2.3.1. Type: Standard
+#### 2.3.1. Type: Standard Tooltip
 
 - status: MUST
     
@@ -102,14 +103,14 @@ DB 등록: 3차
     content: Standard B의 Container는 default 또는 light_gray 구성을 사용할 수 있습니다.
     
 
-#### 2.3.2. Type: Label
+#### 2.3.2. Type: Label Tooltip
 
 - status: MUST
     
     content: Body Text로 간단한 안내 내용을 구성합니다.
     
 
-#### 2.3.3. Type: Meta
+#### 2.3.3. Type: Meta Tooltip
 
 - status: MUST
     
@@ -128,7 +129,7 @@ DB 등록: 3차
     content: Item에 Bullet과 Description Text를 선택적으로 제공합니다.
     
 
-#### 2.3.4. Type: Bubble
+#### 2.3.4. Type: Bubble Tooltip
 
 - status: MUST
     
@@ -156,7 +157,7 @@ DB 등록: 3차
     
 - status: MUST
     
-    content: Bubble의 꼬리는 Trigger의 가로 중앙에 맞춥니다.
+    content: Bubble Tooltip의 꼬리는 Trigger의 가로 중앙에 맞춥니다.
     
 
 ### 2.5. 내부 운영 규칙
@@ -171,7 +172,7 @@ DB 등록: 3차
     
 - status: MUST
     
-    content: Standard B와 Bubble은 PC와 Mobile을 구분하여 다바이스별 규격을 적용합니다.
+    content: Standard B Tooltip와 Bubble Tooltip은 PC와 Mobile을 구분하여 다바이스별 규격을 적용합니다.
     
 - status: MUST
     

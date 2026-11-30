@@ -3,9 +3,9 @@
 DB 등록: 2차
 담당자: Lani
 분류: 02. Element
-작업: 2026년 11월 19일 오후 2:35
+작업: 2026년 11월 20일 오후 5:36
 작업상태: 1차 완료
-하위 항목: Image (Image%203ba159291832802a8cc6fcf8bb0e4a67.md), Label  (Label%203ba15929183280d89974ea2b6e90caae.md), Meta (Meta%203ba159291832802cbea0db474a1a6962.md), Color (Color%203ba15929183280828f7ae9e6719a03dc.md)
+하위 항목: Image Selector (https://app.notion.com/p/Image-Selector-3ba159291832802a8cc6fcf8bb0e4a67?pvs=21), Label Selector (https://app.notion.com/p/Label-Selector-3ba15929183280d89974ea2b6e90caae?pvs=21), Meta Selector (https://app.notion.com/p/Meta-Selector-3ba159291832802cbea0db474a1a6962?pvs=21), Color Selector (https://app.notion.com/p/Color-Selector-3ba15929183280828f7ae9e6719a03dc?pvs=21)
 
 # Option Selector (옵션 선택)
 
@@ -18,17 +18,17 @@ DB 등록: 2차
 
 ### 0.2. 타입 목록
 
-- Image: 이미지 또는 로고로 구성된 옵션
-- Label: 텍스트 라벨로 구성된 옵션
-- Meta: 메인 텍스트와 보조 정보로 구성된 옵션
-- Color: 원형 컬러칩으로 구성된 색상 옵션
+- Image Selector: 이미지 또는 로고로 구성된 옵션
+- Label Selector: 텍스트 라벨로 구성된 옵션
+- Meta Selector: 메인 텍스트와 보조 정보로 구성된 옵션
+- Color Selector: 원형 컬러칩으로 구성된 색상 옵션
 
 ### 0.3. 검색 키워드
 
-- Image: `이미지 옵션`, `이미지`, `로고`
-- Label: `텍스트 옵션`, `사이즈`, `라벨`
-- Meta: `정보 옵션`, `가격`, `보조 정보`
-- Color: `색상 옵션`, `컬러칩`, `색상`, `컬러`
+- Image Selector: `이미지 옵션`, `이미지`, `로고`
+- Label Selector: `텍스트 옵션`, `사이즈`, `라벨`
+- Meta Selector: `정보 옵션`, `가격`, `보조 정보`
+- Color Selector: `색상 옵션`, `컬러칩`, `색상`, `컬러`
 
 ---
 
@@ -37,7 +37,7 @@ DB 등록: 2차
 ### 1.1. 정의
 
 - Option Selector는 다양한 상품 옵션 조합을 제시하고, 사용자가 그중 하나를 선택하도록 하는 UI 요소입니다.
-- 옵션을 표현하는 방식에 따라 Image, Label, Meta, Color 타입으로 구분합니다.
+- 옵션을 표현하는 방식에 따라 Image Selector, Label Selector, Meta Selector, Color Selector 타입으로 구분합니다.
 
 ### 1.2. 적용 상황
 
@@ -73,14 +73,14 @@ DB 등록: 2차
 
 ### 2.2. 타입 선택 기준
 
-- Image: 대표 이미지·로고를 보고 옵션을 선택할 때 사용합니다.
-- Label: 텍스트로 제시된 옵션을 선택할 때 사용합니다.
-- Meta: 메인 텍스트와 보조 정보를 함께 확인하며 옵션을 선택할 때 사용합니다.
-- Color: 컬러 옵션을 선택할 때 사용합니다.
+- Image Selector: 대표 이미지·로고를 보고 옵션을 선택할 때 사용합니다.
+- Label Selector: 텍스트로 제시된 옵션을 선택할 때 사용합니다.
+- Meta Selector: 메인 텍스트와 보조 정보를 함께 확인하며 옵션을 선택할 때 사용합니다.
+- Color Selector: 컬러 옵션을 선택할 때 사용합니다.
 
 ### 2.3. 타입별 사용 규칙
 
-#### 2.3.1. Type: Image
+#### 2.3.1. Type: Image Selector
 
 - status: MUST
     
@@ -91,7 +91,7 @@ DB 등록: 2차
     content: 이미지는 옵션 영역 안에서 중앙 정렬합니다.
     
 
-#### 2.3.2. Type: Label
+#### 2.3.2. Type: Label Selector
 
 - status: MUST
     
@@ -106,7 +106,7 @@ DB 등록: 2차
     content: Standard_A와 Standard_B는 SEC 전용으로 사용합니다.
     
 
-#### 2.3.3. Type: Meta
+#### 2.3.3. Type: Meta Selector
 
 - status: MUST
     
@@ -137,7 +137,7 @@ DB 등록: 2차
     content: Left Aligned Data는 Label 아래에 Metadata를 배치하고, 두 요소를 왼쪽 정렬합니다.
     
 
-#### 2.3.4. Type: Color
+#### 2.3.4. Type: Color Selector
 
 - status: MUST
     
@@ -164,4 +164,4 @@ DB 등록: 2차
     
 - status: MUST
     
-    content: Color 옵션의 텍스트는 상단 16px 또는 하단 8px 간격으로 배치합니다.
+    content: 색상명은 Color Selector 위에 배치하는 경우 16px, 아래에 배치하는 경우 8px 간격을 둡니다.

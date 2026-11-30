@@ -49,11 +49,16 @@ DB 등록: 3차
 
 ### **2.1. 공통 규칙**
 
-- status: MUST content: 기본적으로 상위 세 개의 카테고리만 펼치고, 나머지 카테고리는 접어 둡니다.
-- status: MUST content: 관련 항목은 계층에 따라 그룹으로 묶고, 구분선과 간격으로 그룹을 명확히 구분합니다.
-- status: SHOULD content: 선택할 수 없는 항목은 Disabled 상태로 표시합니다.
-- status: AVOID content: 모든 카테고리를 기본으로 펼쳐 두지 않습니다.
-- status: AVOID content: 구분선이나 간격 없이 서로 다른 그룹의 항목을 이어 붙이지 않습니다.
+- status: MUST
+content: 기본적으로 상위 세 개의 카테고리만 펼치고, 나머지 카테고리는 접어 둡니다.
+- status: MUST
+content: 관련 항목은 계층에 따라 그룹으로 묶고, 구분선과 간격으로 그룹을 명확히 구분합니다.
+- status: SHOULD
+content: 선택할 수 없는 항목은 Disabled 상태로 표시합니다.
+- status: AVOID
+content: 모든 카테고리를 기본으로 펼쳐 두지 않습니다.
+- status: AVOID
+content: 구분선이나 간격 없이 서로 다른 그룹의 항목을 이어 붙이지 않습니다.
 
 ### **2.2. Type 선택 규칙**
 
@@ -71,26 +76,40 @@ DB 등록: 3차
 
 #### **2.3.1. Type: Header**
 
-- status: MUST content: 하위 항목 그룹을 대표하는 제목 영역으로 사용하며, 클릭이나 탭으로 펼침(Expanded)과 접힘(Collapsed)을 전환합니다.
-- status: MUST content: 기본적으로 상위 세 개의 Header만 펼치고 나머지는 접어 둡니다.
-- status: SHOULD content: Header 사이에는 구분선을 두어 그룹 간 경계를 구분합니다.
-- status: SHOULD content: Header 라벨은 대문자로 표기합니다. [확인 필요: GUI 예시는 대문자이나 PDF에 규칙으로 명시되어 있지 않음]
+- status: MUST
+content: 하위 항목 그룹을 대표하는 제목 영역으로 사용하며, 클릭이나 탭으로 펼침(Expanded)과 접힘(Collapsed)을 전환합니다.
+- status: MUST
+content: 기본적으로 상위 세 개의 Header만 펼치고 나머지는 접어 둡니다.
+- status: SHOULD
+content: Header 사이에는 구분선을 두어 그룹 간 경계를 구분합니다.
+- status: SHOULD
+content: Header 라벨은 대문자로 표기합니다.
 
 #### **2.3.2. Type: Item / Default**
 
-- status: MUST content: Header 아래의 하위 항목으로, 각 항목을 대표하는 제목 영역에 사용합니다.
-- status: SHOULD content: 선택된 항목은 Selected 상태로 표시하여 다른 항목과 구분합니다.
-- status: ALLOW content: 하위 항목이 있는 경우 펼침과 접힘을 적용하고, 아이콘으로 상태를 표시할 수 있습니다.
+- status: MUST
+content: Header 아래의 하위 항목으로, 각 항목을 대표하는 제목 영역에 사용합니다.
+- status: SHOULD
+content: 선택된 항목은 Selected 상태로 표시하여 다른 항목과 구분합니다.
+- status: ALLOW
+content: 하위 항목이 있는 경우 펼침과 접힘을 적용하고, 아이콘으로 상태를 표시할 수 있습니다.
 
 #### **2.3.3. Type: Item / Indent**
 
-- status: MUST content: 여러 항목 중 하나만 선택해야 하는 항목을 나열할 때 사용합니다.
-- status: SHOULD content: 선택된 항목은 Selected 상태로 표시하여 다른 항목과 구분합니다.
-- status: AVOID content: 여러 항목을 동시에 선택해야 하는 경우에는 Item / Indent를 사용하지 않고 Item / Selection을 사용합니다.
+- status: MUST
+content: 여러 항목 중 하나만 선택해야 하는 항목을 나열할 때 사용합니다.
+- status: SHOULD
+content: 선택된 항목은 Selected 상태로 표시하여 다른 항목과 구분합니다.
+- status: AVOID
+content: 여러 항목을 동시에 선택해야 하는 경우에는 Item / Indent를 사용하지 않고 Item / Selection을 사용합니다.
 
 #### **2.3.4. Type: Item / Selection**
 
-- status: MUST content: 여러 항목을 보면서 복수 선택해야 할 때 사용합니다.
-- status: MUST content: 선택 컨트롤(Check Box)과 라벨을 함께 배치하며, 선택 동작은 Selection Control의 Check Box 규칙을 따릅니다.
-- status: ALLOW content: 라벨 옆에 괄호 숫자(Count Text)를 함께 표시할 수 있습니다. [확인 필요: 숫자가 나타내는 의미가 PDF에 정의되어 있지 않음]
-- status: AVOID content: 하나만 선택해야 하는 경우에는 Item / Selection을 사용하지 않고 Item / Indent를 사용합니다.
+- status: MUST
+content: 여러 항목을 보면서 복수 선택해야 할 때 사용합니다.
+- status: MUST
+content: 선택 컨트롤(Check Box)과 라벨을 함께 배치하며, 선택 동작은 Selection Control의 Check Box 규칙을 따릅니다.
+- status: ALLOW
+content: 라벨 옆에 괄호 숫자(Count Text)를 함께 표시할 수 있습니다.
+- status: AVOID
+content: 하나만 선택해야 하는 경우에는 Item / Selection을 사용하지 않고 Item / Indent를 사용합니다.

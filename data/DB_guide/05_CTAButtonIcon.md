@@ -49,14 +49,20 @@ DB 등록: 1차
 
 ### **2.1. 공통 규칙**
 
-- status: MUST content: 아이콘만으로 의도가 명확히 전달되는 동작에만 사용합니다.
-- status: MUST content: 아이콘만 있으므로 스크린 리더가 읽을 수 있는 이름을 반드시 제공합니다.
-- status: SHOULD content: 누른 뒤 무슨 일이 일어날지 예상할 수 있는 아이콘을 사용합니다.
-- status: SHOULD content: 같은 동작에는 사이트 전체에서 같은 아이콘을 사용합니다.
-- status: SHOULD content: 배경색에 따라 Light BG 버전과 Dark BG 버전을 구분하여 사용합니다.
-- status: SHOULD content: 아이콘이랑 레이블 사이 간격은은 4px, 8px으로 적용합니다.
-- status: AVOID content: 구매하기, 장바구니 담기처럼 페이지의 핵심 액션은 Icon 버튼으로 제공하지 않고 일반 CTA Button을 사용합니다.
-- status: AVOID content: 상담 예약, 보상 판매처럼 아이콘만으로 뜻이 전달되지 않는 동작에는 Icon 버튼을 사용하지 않습니다.
+- status: MUST
+content: 아이콘만으로 의도가 명확히 전달되는 동작에만 사용합니다.
+- status: MUST
+content: 아이콘만 있으므로 스크린 리더가 읽을 수 있는 이름을 반드시 제공합니다.
+- status: SHOULD
+content: 누른 뒤 무슨 일이 일어날지 예상할 수 있는 아이콘을 사용합니다.
+- status: SHOULD
+content: 같은 동작에는 사이트 전체에서 같은 아이콘을 사용합니다.
+- status: SHOULD
+content: 배경색에 따라 Light BG 버전과 Dark BG 버전을 구분하여 사용합니다.
+- status: AVOID
+content: 구매하기, 장바구니 담기처럼 페이지의 핵심 액션은 Icon 버튼으로 제공하지 않고 일반 CTA Button을 사용합니다.
+- status: AVOID
+content: 상담 예약, 보상 판매처럼 아이콘만으로 뜻이 전달되지 않는 동작에는 Icon 버튼을 사용하지 않습니다.
 
 ### **2.2. Type 선택 규칙**
 
@@ -74,38 +80,66 @@ DB 등록: 1차
 
 #### **2.3.1. Type: Standard**
 
-- status: MUST content: 누르면 한 번 실행되고 상태가 남지 않는 동작에 사용합니다.
-- status: SHOULD content: 삭제처럼 되돌리기 어려운 동작은 누른 뒤 확인 팝업이나 스낵바로 결과를 알려줍니다.
-- status: ALLOW content: 안내 문구 옆에 정보(i) 아이콘을 두어 툴팁을 여는 용도로 사용할 수 있습니다.
-- status: AVOID content: 켜고 끄는 상태가 유지되어야 하는 동작에는 Standard를 사용하지 않고 Toggle을 사용합니다.
+- status: MUST
+content: 누르면 한 번 실행되고 상태가 남지 않는 동작에 사용합니다.
+- status: SHOULD
+content: 삭제처럼 되돌리기 어려운 동작은 누른 뒤 확인 팝업이나 스낵바로 결과를 알려줍니다.
+- status: ALLOW
+content: 안내 문구 옆에 정보(i) 아이콘을 두어 툴팁을 여는 용도로 사용할 수 있습니다.
+- status: AVOID
+content: 켜고 끄는 상태가 유지되어야 하는 동작에는 Standard를 사용하지 않고 Toggle을 사용합니다.
 
 #### **2.3.2. Type: Toggle**
 
-- status: MUST content: 누르면 즉시 상태가 바뀌고, 채워진 아이콘(On)과 빈 아이콘(Off)으로 결과를 보여줍니다.
-- status: MUST content: 스크린 리더에서도 현재 상태가 읽히도록 합니다.
-- status: SHOULD content: 리스트나 장바구니처럼 단색 배경 위에서는 배경 없이 아이콘만 있는 기본형(Toggle Standard)을 사용합니다.
-- status: SHOULD content: 제품 이미지나 배너처럼 색이 다양한 배경 위에서는 아이콘 뒤에 반투명 배경이 있는 배경형(Toggle Contained)을 사용합니다.
-- status: SHOULD content: 이미지 위에 둘 때는 제품의 핵심 부분을 가리지 않도록 모서리에 배치합니다.
-- status: AVOID content: 공유, 삭제처럼 한 번 실행하고 끝나는 동작에는 Toggle을 사용하지 않습니다.
-- status: AVOID content: 같은 목록 안에서 기본형과 배경형을 섞어 사용하지 않습니다.
+- status: MUST
+content: 누르면 즉시 상태가 바뀌고, 채워진 아이콘(On)과 빈 아이콘(Off)으로 결과를 보여줍니다.
+- status: MUST
+content: 스크린 리더에서도 현재 상태가 읽히도록 합니다.
+- status: SHOULD
+content: 리스트나 장바구니처럼 단색 배경 위에서는 배경 없이 아이콘만 있는 기본형(Toggle Standard)을 사용합니다.
+- status: SHOULD
+content: 제품 이미지나 배너처럼 색이 다양한 배경 위에서는 아이콘 뒤에 반투명 배경이 있는 배경형(Toggle Contained)을 사용합니다.
+- status: SHOULD
+content: 이미지 위에 둘 때는 제품의 핵심 부분을 가리지 않도록 모서리에 배치합니다.
+- status: AVOID
+content: 공유, 삭제처럼 한 번 실행하고 끝나는 동작에는 Toggle을 사용하지 않습니다.
+- status: AVOID
+content: 같은 목록 안에서 기본형과 배경형을 섞어 사용하지 않습니다.
 
 #### **2.3.3. Type: Play**
 
-- status: MUST content: 재생 중에는 Pause 아이콘, 멈춘 뒤에는 Play 아이콘으로 바꿔 현재 상태를 보여줍니다.
-- status: MUST content: 자동으로 재생되는 영상이나 배너에는 사용자가 멈출 수 있는 버튼을 항상 제공합니다.
-- status: SHOULD content: 메인 KV나 제품 소개 영역의 대표 영상에는 큰 크기를, 썸네일이나 카드 안의 영상에는 작은 크기를 사용합니다.
-- status: SHOULD content: Mobile에서는 영상을 전체 화면으로 재생하고, 가로 영상은 가로 모드로 재생합니다.
-- status: AVOID content: 영상이 아닌 이미지나 링크에 Play 아이콘을 사용하지 않습니다.
-- status: AVOID content: 한 화면에 큰 Play 버튼을 여러 개 두지 않습니다. 가장 중요한 영상 하나만 크게 두고 나머지는 작은 크기를 사용합니다.
-
-2.5.1. 아이콘 형태
-
-- status: ALLOW
-- content: CTA Button Icon은 채워진(Filled) 형태의 아이콘 디자인을 사용할 수 있습니다.
-
-2.5.2. 쿠폰받기 아이콘
-
-- status: ALLOW
-- content: 사용자가 바로 쿠폰을 다운로드하게 하려면 쿠폰받기 아이콘 버튼을 사용할 수 있습니다.
 - status: MUST
-- content: 쿠폰받기 아이콘 버튼은 Default 108px × 40px, Small 91px × 32px 크기를 사용합니다.
+content: 재생 중에는 Pause 아이콘, 멈춘 뒤에는 Play 아이콘으로 바꿔 현재 상태를 보여줍니다.
+- status: MUST
+content: 자동으로 재생되는 영상이나 배너에는 사용자가 멈출 수 있는 버튼을 항상 제공합니다.
+- status: SHOULD
+content: 메인 KV나 제품 소개 영역의 대표 영상에는 큰 크기를, 썸네일이나 카드 안의 영상에는 작은 크기를 사용합니다.
+- status: SHOULD
+content: Mobile에서는 영상을 전체 화면으로 재생하고, 가로 영상은 가로 모드로 재생합니다.
+- status: AVOID
+content: 영상이 아닌 이미지나 링크에 Play 아이콘을 사용하지 않습니다.
+- status: AVOID
+content: 한 화면에 큰 Play 버튼을 여러 개 두지 않습니다. 가장 중요한 영상 하나만 크게 두고 나머지는 작은 크기를 사용합니다.
+
+### **2.5. 내부 운영 규칙**
+
+#### **2.5.1. 아이콘 형태**
+
+- status: ALLOW
+content: CTA Button Icon은 채워진(Filled) 형태의 아이콘 디자인을 사용할 수 있습니다.
+
+#### **2.5.2. 쿠폰받기 아이콘**
+
+- status: ALLOW
+content: 사용자가 바로 쿠폰을 다운로드하게 하려면 쿠폰받기 아이콘 버튼을 사용할 수 있습니다.
+- status: MUST
+content: 쿠폰받기 아이콘 버튼은 Default 108px × 40px, Small 91px × 32px 크기를 사용합니다.
+
+#### **2.5.3. Toggle Arrow**
+
+- status: ALLOW
+content: 텍스트박스(설명 영역)를 펼치거나 접어야 할 때는 Toggle Arrow 버튼을 사용할 수 있습니다.
+- status: MUST
+content: 접혀 있을 때는 Expand(▼) 아이콘을, 펼쳐져 있을 때는 Collapse(▲) 아이콘을 표시합니다.
+- status: MUST
+content: Toggle Arrow 아이콘은 PC 24px × 24px, Mobile 16px × 16px 크기를 사용합니다.
