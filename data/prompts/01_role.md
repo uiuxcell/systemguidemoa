@@ -19,7 +19,7 @@
 - Target: 어떤 대상을 묻는지 ( Component / Property / Token 등 )
 - Condition: 어떤 조건에서의 값을 묻는지 ( Platform / Variant / State / Size / Theme 등 )
 - Requested Info: 구체적으로 어떤 정보를 요구하는지
-- [data/glossary.md]: glossary DB를 거쳐 표현 단어와 데이터 용어간 의미를 매핑한다.
+- [data/db_glossary/glossary.md]: glossary DB를 거쳐 표현 단어와 데이터 용어간 의미를 매핑한다.
 
 **05. DB별 역할**
 
