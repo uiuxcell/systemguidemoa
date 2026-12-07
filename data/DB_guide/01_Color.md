@@ -3,9 +3,9 @@
 DB 등록: 1차
 담당자: semi
 분류: 01. Foundation
-작업: 2026년 11월 19일 오후 2:34
+작업: 2026년 12월 7일 오후 6:05
 작업상태: 1차 완료
-하위 항목: Primary Color (Primary%20Color%203981592918328061a90fe60615a6f12a.md), Secondary Color (Secondary%20Color%2039815929183280029da6e1518e68fedf.md), Grayscale (Grayscale%203981592918328044a673e7cc430308e4.md), Neutral Color (Neutral%20Color%20398159291832808bb835ec1aa700ae82.md), Theme (Theme%2040015929183280acae03cf21ef5a2d78.md), Accent (Accent%2041b15929183280c5a497c6a256e5a403.md)
+하위 항목: Primary Color (https://app.notion.com/p/Primary-Color-3981592918328061a90fe60615a6f12a?pvs=21), Secondary Color (https://app.notion.com/p/Secondary-Color-39815929183280029da6e1518e68fedf?pvs=21), Grayscale (https://app.notion.com/p/Grayscale-3981592918328044a673e7cc430308e4?pvs=21), Neutral Color (https://app.notion.com/p/Neutral-Color-398159291832808bb835ec1aa700ae82?pvs=21), Theme (https://app.notion.com/p/Theme-40015929183280acae03cf21ef5a2d78?pvs=21), Accent (https://app.notion.com/p/Accent-41b15929183280c5a497c6a256e5a403?pvs=21)
 
 # Colors (컬러)
 
@@ -28,7 +28,7 @@ DB 등록: 1차
 ### 0.3. 검색 키워드
 
 - `Primary Color` : `Primary`, `Skyblue`, `브랜드 컬러`, `핵심 컬러`, `주요 액션`, `버튼`, `로고`
-- `Secondary Color` : `Secondary`, `Coral`, `Orange`, `Sea Blue`, `Teal`, `보조 컬러`, `강조 컬러`, `정보성 태그`
+- `Secondary Color` : `Secondary`, `Coral`, `Orange`, `Sea Blue`, `Teal`,`Green` , `보조 컬러`, `강조 컬러`, `정보성 태그`
 - `Grayscale` : `그레이스케일`, `회색`, `텍스트`, `명도`, `구분선`, `비활성`, `텍스트 위계`
 - `Neutral Color` : `Neutral`, `뉴트럴`, `배경색`, `카드 배경`, `표면 컬러`
 - `Theme` : `라이트`, `다크`, `Light`, `Dark`, `배경 대비`, `명도 대비`, `텍스트 가독성`, `테마`
@@ -127,6 +127,7 @@ Accent는 상품평 별점에만 사용하는
     
     content: `Orange Dark`, `Teal Dark`는 텍스트의 시인성과 명도 대비를 확보하기 위한 목적으로 사용할 수 있습니다.
     
+- content: `Green`, `Green Dark`는 글로벌 서비스에서 `Eco` 상태를 표시하는 데 사용할 수 있으며, 국내 서비스에서는 현재 사용하지 않습니다
 
 #### 2.3.3. Type: Grayscale
 

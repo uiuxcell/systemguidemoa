@@ -3,7 +3,7 @@
 DB 등록: 2차
 담당자: semi
 분류: 01. Foundation
-작업: 2026년 11월 19일 오후 2:46
+작업: 2026년 12월 7일 오후 1:52
 작업상태: 1차 완료
 하위 항목: Bold (Bold%2040715929183280e6972ad06759855706.md), Regular (Regular%2040715929183280a8b5a3ffdc27ef5767.md), Light (Light%2040715929183280a694c5eb3d7f7a3f8d.md)
 
@@ -117,6 +117,14 @@ DB 등록: 2차
     
 - status: MUST
 content: 제작 단계에서 아이콘의 크기와 정렬은 정의된 `Grid` 및 `Keyline`을 기준으로 설정합니다.
+- status: MUST
+    
+    content: 아이콘은 96×96px 제작 규격을 기준으로 각 타입에 정의된 Exterior Stroke 두께를 적용합니다.
+    
+- status: MUST
+    
+    content: 아이콘 내부의 장식 및 세부 표현 요소에는 각 타입에 정의된 Interior Stroke 두께를 적용합니다.
+    
 
 #### 2.4.3. Keyline Shapes
 
@@ -128,13 +136,11 @@ content: 제작 단계에서 아이콘의 크기와 정렬은 정의된 `Grid` �
     
     content: 키라인의 테두리는 `Borders Align: Center`를 기준으로 중앙 정렬합니다.
     
-
-Keyline Shapes 기준
-
-- `Square` : `82×82px`
-- `Circle` : `86×86px`
-- `Vertical Rectangle` : `66×86px` (W×H)
-- `Horizontal Rectangle` : `88×60px` (W×H)
+- Keyline Shapes 기준
+    - `Square` : `82×82px`
+    - `Circle` : `86×86px`
+    - `Vertical Rectangle` : `66×86px` (W×H)
+    - `Horizontal Rectangle` : `88×60px` (W×H)
 
 #### 2.4.4. Anatomy
 
@@ -159,10 +165,8 @@ Keyline Shapes 기준
     
     content: 외곽선과 내부선의 굵기는 시각적 균형을 고려하여 구분하며, 정의된 규격을 임의로 변경하지 않습니다.
     
-
-Stroke Weight 적용 예시
-
-- `Regular` : `Exterior Stroke 5px` / `Interior Stroke 4px`
+- Stroke Weight 적용 예시
+`Regular` : `Exterior Stroke 5px` / `Interior Stroke 4px`
 
 #### 2.4.6. Stroke Terminal
 
@@ -255,16 +259,15 @@ content: 브랜드 로고는 해당 브랜드에서 제공하는 공식 로고 �
 #### 2.4.12. Stroke Type 사용 시 유의사항
 
 - status: MUST
-
 content: `24×24px` 아이콘에 `Bold` 타입을 적용하는 경우, `GNB` 영역에서만 사용합니다.
 
 ### 2.5. 내부 운영 규칙
 
 - status: SHOULD
-- content: 화면에 아이콘을 배치할 때는 `2.2. 타입 선택 기준`에 정의된 UI 적용 크기를 우선 사용합니다. 정의된 크기로 배치하기 어려운 경우에는 4px 배수의 크기를 우선 적용합니다.
+content: 화면에 아이콘을 배치할 때는 `2.2. 타입 선택 기준`에 정의된 UI 적용 크기를 우선 사용합니다. 정의된 크기로 배치하기 어려운 경우에는 4px 배수의 크기를 우선 적용합니다.
 - status: ALLOW
-- content: 레이아웃 제약으로 4px 배수의 크기를 적용하기 어려운 경우, `18×18px`, `22×22px` 등 다른 짝수 크기를 사용할 수 있습니다.
+content: 레이아웃 제약으로 4px 배수의 크기를 적용하기 어려운 경우, `18×18px`, `22×22px` 등 다른 짝수 크기를 사용할 수 있습니다.
 - status: SHOULD
-- content: 아이콘은 `Black(#000000)`을 기본으로 사용하며, 텍스트와 함께 사용하는 경우에는 해당 텍스트의 컬러에 맞춰 적용합니다.
+content: 아이콘은 `Black(#000000)`을 기본으로 사용하며, 텍스트와 함께 사용하는 경우에는 해당 텍스트의 컬러에 맞춰 적용합니다.
 - status: SHOULD
-- content: 한 페이지에서 사용하는 3D 아이콘은 재질, 색감, 시점, 조명 등 표현 스타일을 일관되게 유지합니다.
+content: 한 페이지에서 사용하는 3D 아이콘은 재질, 색감, 시점, 조명 등 표현 스타일을 일관되게 유지합니다.

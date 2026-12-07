@@ -128,14 +128,7 @@ content: 한 화면에 큰 Play 버튼을 여러 개 두지 않습니다. 가장
 - status: ALLOW
 content: CTA Button Icon은 채워진(Filled) 형태의 아이콘 디자인을 사용할 수 있습니다.
 
-#### **2.5.2. 쿠폰받기 아이콘**
-
-- status: ALLOW
-content: 사용자가 바로 쿠폰을 다운로드하게 하려면 쿠폰받기 아이콘 버튼을 사용할 수 있습니다.
-- status: MUST
-content: 쿠폰받기 아이콘 버튼은 Default 108px × 40px, Small 91px × 32px 크기를 사용합니다.
-
-#### **2.5.3. Toggle Arrow**
+#### **2.5.2. Toggle Arrow**
 
 - status: ALLOW
 content: 텍스트박스(설명 영역)를 펼치거나 접어야 할 때는 Toggle Arrow 버튼을 사용할 수 있습니다.

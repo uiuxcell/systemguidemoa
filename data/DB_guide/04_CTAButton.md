@@ -204,3 +204,10 @@ content: 화면 공간을 절약하면서 특정 기능을 바로 실행해야 �
 
 - status: MUST
 content: CTA 버튼의 영문, 한글, 숫자에는 모두 SamsungOneKoreanOTF 폰트 700을 사용합니다.
+
+#### **2.5.4. 쿠폰받기 아이콘**
+
+- status: ALLOW
+content: 사용자가 바로 쿠폰을 다운로드하게 하려면 쿠폰받기 아이콘 버튼을 사용할 수 있습니다.
+- status: MUST
+content: 쿠폰받기 아이콘 버튼은 Default 108px × 40px, Small 91px × 32px 크기를 사용합니다.

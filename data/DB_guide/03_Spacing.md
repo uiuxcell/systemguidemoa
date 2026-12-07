@@ -3,7 +3,7 @@
 DB 등록: 1차
 담당자: Daisy
 분류: 01. Foundation
-작업: 2026년 11월 19일 오후 2:32
+작업: 2026년 12월 3일 오후 2:25
 작업상태: 1차 완료
 하위 항목: Inset (Inset%2039815929183280409a8ede3d218060f9.md), Gap (Gap%20398159291832807fbe1fd946c7322c0a.md), Grid (Grid%20398159291832807a9f4af34867452d02.md)
 
@@ -102,6 +102,8 @@ content: 텍스트와 아이콘이 결합된 구조에는 정의된 4px 간격�
 content: 메인 타이틀과 서브 설명 문구가 결합된 구조에는 정의된 4px 간격을 적용합니다.
 - status: MUST
 content: 가격과 통화 단위, 할인율 등 데이터와 단위가 결합된 구조에는 정의된 간격 스펙을 적용합니다.
+- status: MUST
+content: 컴포넌트별로 별도의 간격 스펙이 정의된 경우, 해당 컴포넌트의 스펙을 우선 적용합니다.
 - status: SHOULD
 content: 요소의 배치 방향과 관계에 따라 적절한 Gap 타입과 간격 값을 선택합니다.
 - status: ALLOW
@@ -130,14 +132,53 @@ content: 그리드 구조와 관계없는 개별 요소나 단순 나열 구조�
 
 #### 2.5.1. 화면 좌우 여백
 
-- status: MUSTcontent: PC 1440px 화면에서는 좌우 24px의 여백을 제외한 1392px을 콘텐츠 작업영역으로 사용합니다.
-- status: MUSTcontent: 모바일 및 Fold 환경에서는 화면 좌우에 각각 24px의 여백을 적용합니다.
+- status: MUST
+content: PC 1440px 화면에서는 좌우 24px의 여백을 제외한 1392px을 콘텐츠 작업영역으로 사용합니다.
+- status: MUST
+content: 모바일 및 Fold 환경에서는 화면 좌우에 각각 24px의 여백을 적용합니다.
 
 #### 2.5.2. 섹션 간격
 
-- status: SHOULDcontent: PC 환경에서 섹션 간 세로 간격은 100~160px 사용을 권장합니다.
-- status: SHOULDcontent: 모바일 및 Fold 환경에서 섹션 간 세로 간격은 60~100px 사용을 권장합니다.
+- status: SHOULD
+content: PC 환경에서 섹션 간 세로 간격은 100~160px 사용을 권장합니다.
+- status: SHOULD
+content: 모바일 및 Fold 환경에서 섹션 간 세로 간격은 60~100px 사용을 권장합니다.
 
 #### 2.5.3. 타이틀 및 디스클레이머 간격
 
-- status: SHOULDcontent: 타이틀과 디스클레이머 사이에는 고정된 간격이 정의되어 있지 않으며, Element Gap 기준으로 주변 컴포넌트 간격보다 좁게 적용하는 것을 권장합니다.
+- status: SHOULD
+content: 타이틀과 디스클레이머 사이에는 고정된 간격이 정의되어 있지 않으며, Element Gap 기준으로 주변 컴포넌트 간격보다 좁게 적용하는 것을 권장합니다.
+
+#### 2.5.4. **뷰포트 및 작업 영역**
+
+- status: MUST
+    
+    content: PC는 1920px 뷰포트를 기준으로 제작하며, 콘텐츠 영역의 최대 너비는 1440px로 설정합니다.
+    
+- status: MUST
+    
+    content: PC 콘텐츠 영역 1440px에서 좌우 각각 24px의 여백을 제외한 1392px을 실제 작업영역으로 사용합니다.
+    
+- status: MUST
+    
+    content: 태블릿은 800px을 기준 뷰포트로 사용하며, 801px 또는 802px 등으로 표기되는 경우에도 작업 기준은 800px로 통일합니다.
+    
+- status: MUST
+    
+    content: 모바일은 가로 360px, 세로 740px을 기준 뷰포트로 사용합니다.
+    
+- status: MUST
+    
+    content: 모바일과 태블릿은 화면 좌우에 각각 24px의 여백을 적용합니다.
+    
+- status: AVOID
+    
+    content: 모바일 기준인 360px보다 작은 뷰포트 규격은 별도로 제작하지 않습니다.
+    
+- status: MUST
+    
+    content: 태블릿 환경의 요소 및 컴포넌트 간 간격은 모바일에 정의된 Gap 규격을 적용합니다.
+    
+- status: ALLOW
+    
+    content: 태블릿 환경에서는 콘텐츠 구성과 화면 특성에 따라 PC의 레이아웃 구조를 적용할 수 있습니다.

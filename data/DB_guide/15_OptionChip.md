@@ -3,9 +3,9 @@
 DB 등록: 2차
 담당자: Rhea
 분류: 02. Element
-작업: 2026년 11월 19일 오후 2:38
+작업: 2026년 12월 3일 오후 2:56
 작업상태: 1차 완료
-하위 항목: Color (Color%203b415929183280189706d8dd36864708.md), Label (Label%203b415929183280678f44e4982bec5c08.md)
+하위 항목: Color (https://app.notion.com/p/Color-3b415929183280189706d8dd36864708?pvs=21), Label (https://app.notion.com/p/Label-3b415929183280678f44e4982bec5c08?pvs=21)
 
 # Option Chip (옵션 칩)
 
@@ -70,18 +70,22 @@ DB 등록: 2차
     
 - status: `MUST`
     
+    content: 컬러는 각 타입 및 요소에 해당하는 `DB_tokens`의 정의를 따른다.
+    
+- status: `MUST`
+    
     content: `Disabled` 상태는 선택할 수 없는 옵션으로 구분하고 사용자 인터랙션을 허용하지 않는다.
     
 - status: `MUST`
     
-    content: `Label`타입은  `PC`와 `Mobile`에 정의된 규격을 적용한다.
+    content: `Label` 타입은 `PC`와 `Mobile`에 정의된 규격을 적용한다.
     
 - status: `AVOID`
     
     content: 정의된 컴포넌트의 크기, 컬러, Border 및 서체 규격을 임의로 변경하지 않는다.
     
 
-### **2.2. Type 선택 규칙**
+### 2.2. Type 선택 규칙
 
 - `Colorchip`:
     - 색상 자체가 선택 대상이며, 컬러 옵션을 시각적으로 제공해야 할 때 사용합니다.
@@ -111,15 +115,15 @@ DB 등록: 2차
     
 - status: `MUST`
     
-    content: `Inner Circle Border`는 `#000000`, `20%`, `1px (Inline)` 규격을 적용한다.
+    content: `Inner Circle Border`는 `20%` Opacity, `1px (Inline)` 규격을 적용한다.
     
 - status: `MUST`
     
-    content: `Hover` 상태에서는 `32×32px`, `#000000`, `70%`, `1px (Inline)`의 외곽 Border를 적용한다.
+    content: `Hover` 상태에서는 `32×32px`, `70%` Opacity, `1px (Inline)`의 외곽 Border를 적용한다.
     
 - status: `MUST`
     
-    content: `Selected` 상태에서는 `32×32px`, `#000000`, `1px (Inline)`의 외곽 Border를 적용한다.
+    content: `Selected` 상태에서는 `32×32px`, `1px (Inline)`의 외곽 Border를 적용한다.
     
 - status: `MUST`
     
@@ -150,7 +154,7 @@ DB 등록: 2차
     
 - status: `MUST`
     
-    content: `Selected` 상태에서는 `#000000`, `1px (Inline)` Border와 `4px` Radius를 적용한다.
+    content: `Selected` 상태에서는 `1px (Inline)` Border와 `4px` Radius를 적용한다.
     
 - status: `MUST`
     
@@ -175,7 +179,7 @@ DB 등록: 2차
     
 - status: `MUST`
     
-    content: 색상 속성명 Label은 `Samsung One Korean 400`, `12px`, `#000000` 규격을 적용한다.
+    content: 색상 속성명 Label은 `Samsung One Korean 400`, `12px` 규격을 적용한다.
     
 
 ---
