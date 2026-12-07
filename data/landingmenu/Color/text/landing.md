@@ -1,4 +1,4 @@
-<!-- Color 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma 랜딩메뉴.fig 기준) -->
+<!-- Color 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma fix.fig 기준) -->
 
 # 타이틀
 Color의 구성이에요.
@@ -26,6 +26,8 @@ Color의 구성이에요.
 | Sea Blue | #00B3E3 |
 | Teal | #00838F |
 | Teal Dark | #007D89 |
+| Green | #4EAF46 |
+| Green Dark | #007E3B |
 
 ### Grayscale Color
 텍스트·배경·구분선 등의 시각적 위계를 설정
@@ -81,6 +83,7 @@ Accent는 상품평 별점에만 사용하는 전용 색상
 - Coral 계열: 경고·오류 등 부정적인 상태를 표현하는 용도로 사용합니다.
 - Orange 계열: Skyblue와 조합하여 브랜드 아이덴티티를 표현할 때 보조적으로 사용합니다.
 - Teal 계열: 할인율(%)이나 추천 등 정보성 태그의 텍스트 컬러로 사용할 수 있습니다.
+- Green 계열: Green과 Green Dark는 Eco 상태를 표시하는 용도입니다. 국내 서비스에서는 사용하고 있지 않습니다.
 
 | Coral | #EF3434 |
 | Coral Dark | #D62E2E |
@@ -90,6 +93,8 @@ Accent는 상품평 별점에만 사용하는 전용 색상
 | Sea Blue | #00B3E3 |
 | Teal | #00838F |
 | Teal Dark | #007D89 |
+| Green | #4EAF46 |
+| Green Dark | #007E3B |
 
 추가 질문: 투명도 적용 규칙, 컬러 확장 규칙
 

@@ -1,4 +1,4 @@
-<!-- CTA Button 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma 랜딩메뉴.fig 기준) -->
+<!-- CTA Button 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma fix.fig 기준) -->
 
 # 타이틀
 CTA Button의 구성이에요.
@@ -33,6 +33,11 @@ CTA Button의 구성이에요.
 
 ![](img_CTA Button_all_07)
 
+### Coupon Button
+사용자가 바로 쿠폰을 다운로드 할 수 있게 쿠폰 받기 버튼으로 제공
+
+![](img_CTA Button_all_08)
+
 ## Primary Action Button
 
 ### Primary Action Button은 주요 액션에\n사용해요.
@@ -51,7 +56,6 @@ CTA Button의 구성이에요.
 ### Filled (Emphasis)는 즉각적인 주목이\n필요한 최우선 액션에 사용해요.
 즉각적인 주목이 필요한 최우선 액션에만 사용하며,
 페이지당 1개, 오른쪽 상단 배치를 권장해요.
-(단, 최우선 액션을 콘텐츠 섹션 안에 둬야 할 때는 섹션 안에 추가로 둘 수 있어요.)
 
 | Large | 48px |
 | Default | 40px |
@@ -123,5 +127,19 @@ Primary, Secondary보다 가볍게 제공하는 선택적
 높이 40px 버튼 안에 24px × 24px 아이콘을 배치합니다.
 
 ![](img_CTA Button_all_07)
+
+추가 질문: 스펙 및 토큰, CTA Button Icon
+
+## Coupon Button
+
+### Coupon 버튼은 사용자가 바로 쿠폰을 다운로드 할 수 있게 쿠폰 받기 버튼으로 제공해요.
+‘쿠폰 받기’ 텍스트와 다운로드 아이콘을 함께 보여주는 버튼이에요.
+
+배치 영역에 따라 Default 또는 Small 사이즈를 사용해요.
+
+| Default | 108 x 40 |
+| Small | 91 x 32 |
+
+![](img_CTA Button_all_08)
 
 추가 질문: 스펙 및 토큰, CTA Button Icon

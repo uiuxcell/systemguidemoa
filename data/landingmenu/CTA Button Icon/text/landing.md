@@ -1,4 +1,4 @@
-<!-- CTA Button Icon 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma 랜딩메뉴.fig 기준) -->
+<!-- CTA Button Icon 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma fix.fig 기준) -->
 
 # 타이틀
 CTA Button Icon의 구성이에요.
@@ -21,11 +21,6 @@ CTA Button Icon의 구성이에요.
 영상을 재생하거나 멈추는 버튼을 아이콘으로 제공
 
 ![](img_CTA Button Icon_all_03)
-
-### Coupon 버튼
-사용자가 바로 쿠폰을 다운로드 할 수 있게 쿠폰 받기 버튼으로 제공
-
-![](img_CTA Button Icon_all_04)
 
 ## Standard
 
@@ -77,19 +72,5 @@ Small 사이즈는 제품 갤러리 썸네일·카드 안의
 | Small | PC 36 x 36, MO 24 x 24 |
 
 ![](img_CTA Button Icon_all_03)
-
-추가 질문: 스펙 및 토큰, CTA Button
-
-## Coupon
-
-### Coupon 버튼은 사용자가 바로 쿠폰을 다운로드 할 수 있게 쿠폰 받기 버튼으로 제공해요.
-‘쿠폰 받기’ 텍스트와 다운로드 아이콘을 함께 보여주는 버튼이에요.
-
-배치 영역에 따라 Default 또는 Small 사이즈를 사용해요.
-
-| Default | 108 x 40 |
-| Small | 91 x 32 |
-
-![](img_CTA Button Icon_all_04)
 
 추가 질문: 스펙 및 토큰, CTA Button

@@ -1,4 +1,4 @@
-<!-- Badge 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma updated.fig 기준) -->
+<!-- Badge 랜딩메뉴 — 작성법은 data/landingmenu/README.md (Figma fix.fig 기준) -->
 
 # 타이틀
 Badge의 구성이에요.
@@ -69,7 +69,7 @@ Badge의 구성이에요.
 ### Number 뱃지는 확인해야 할 정보의 수량을 표시할 때 사용해요.
 알림, 장바구니, 메시지 등 구체적인 수량을 표현해야 할 때 사용합니다.
 
-※ 수량이 99 이상일 경우 99+로 표기하며, 숫자 외 특수 기호 등을 단독으로 사용하지 않습니다.
+※ 수량이 99 초과일 경우 99+로 표기하며, 숫자 외 특수 기호 등을 단독으로 사용하지 않습니다.
 
 ![](img_badge_all_04)
 
