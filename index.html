@@ -4038,12 +4038,15 @@ function moaLines(html){
     if(!ln.trim()){ if(prev) gap = true; return; }
     var blk = false, kind = 'text', m;
     /* 토큰 첫 번째 분류명: 블랙 */
-    if(ln.charAt(0) === '\u2064'){ ln = '<span class="tk" style="display:block">' + moaCap(ln.slice(1)) + '</span>'; blk = true; kind = 'spec'; }
+    if(ln.charAt(0) === '\u2065'){ ln = '<span class="tk" style="display:block;font-weight:700;color:#000">' + ln.slice(1) + '</span>'; blk = true; kind = 'grp'; }
+    else if(ln.charAt(0) === '\u2064'){ ln = '<span class="tk" style="display:block">' + moaCap(ln.slice(1)) + '</span>'; blk = true; kind = 'spec'; }
     else if(ln.charAt(0) === '\u2063'){ ln = '<span class="ah' + (k === 0 ? ' f' : '') + '" role="heading" aria-level="4">' + ln.slice(1) + '</span>'; blk = true; kind = 'head'; gap = false; }
     else if((m = ln.match(/^\s*(•|\d+\.|<span class="tk">\d+<\/span>\.|-|<span class="tk">-<\/span>)\s+(.*)$/))){ var sp = moaSpec && moaSpecLine(m[2]);
       ln = '<span class="li' + (sp ? ' tk' : '') + '"><i>' + m[1].replace(/<[^>]+>/g, '') + '</i><span>' + (sp ? moaBulletVal(moaLower(m[2])) : m[2]) + '</span></span>'; blk = true; kind = sp ? 'spec' : 'li'; }
     /* 스펙 위아래 16px (Subtitle 바로 다음 스펙은 Subtitle 아래 4px 유지 · 스펙 다음 Subtitle은 4px + Subtitle margin 12px) */
-    var g = prev && kind === 'spec' && prev !== 'spec' && prev !== 'head' ? 16
+    var g = kind === 'grp' ? (prev && prev !== 'head' ? 16 : 0)
+      : prev === 'grp' ? 4
+      : prev && kind === 'spec' && prev !== 'spec' && prev !== 'head' ? 16
       : prev === 'spec' && kind !== 'spec' ? (kind === 'head' ? 4 : 16)
       /* 스펙 아닌 불릿 묶음: 첫 불릿 위 12px · 마지막 불릿 아래(뒤에 텍스트가 있을 때) 12px · 불릿 사이 0 */
       : kind === 'li' && prev === 'li' ? 0
@@ -4067,8 +4070,22 @@ function moaTokGroups(t){
   var body = function(ln){ return ln.replace(B, '').trim(); };
   var isSub = function(ln){ return /^\/[A-Za-z0-9]/.test(body(ln || '')); };
   var isHead = function(ln){ return /^[A-Za-z][\w\-]*:?$/.test(body(ln || '')); };
+  /* 2단계 이상 위계: 첫 뎁스(예: Filled 타입:)를 볼드 타이틀로, 그 아래 2·3뎁스는 경로를 나누지 않고 불릿 한 줄로 */
+  var ind = function(ln){ return ln.match(/^[ \t]*/)[0].replace(/\t/g, '  ').length; };
+  var nextNE = function(k){ for(var j = k + 1; j < L.length; j++) if(L[j].trim()) return j; return -1; };
+  var isParent = function(k){
+    var ln = L[k], j = nextNE(k);
+    if(j < 0 || !B.test(L[j]) || isSub(L[j])) return false;
+    if(B.test(ln)) return ind(L[j]) > ind(ln) || /:$/.test(body(ln));
+    return ind(L[j]) > ind(ln) && /:$/.test(ln.trim()) && ln.trim().length <= 40;
+  };
+  var nested = L.some(function(ln, k){ return isParent(k); });
   for(var k = 0; k < L.length; k++){
     var ln = L[k], b = body(ln), m;
+    if(nested){
+      if(isParent(k)){ if(out.length && out[out.length - 1].trim()) out.push(''); out.push('\u2065' + (B.test(ln) ? b : ln.trim()).replace(/[:：]\s*$/, '')); prev = null; continue; }
+      if(B.test(ln)){ out.push('• ' + b); prev = null; continue; }
+    }
     if(isSub(ln)){ out.push('• ' + b.replace(/^\//, '')); continue; } /* 불릿 뒤 맨 앞 '/' 삭제 */
     if(isHead(ln) && isSub(L[k + 1])){
       if(out.length && out[out.length - 1].trim()) out.push('');
