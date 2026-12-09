@@ -290,6 +290,13 @@ img.limg.fig:hover{opacity:.85}
 .bar.answering .send{display:none}
 .bar.answering .stop{display:flex}
 @keyframes stopIn{from{opacity:0;transform:scale(.6)}}
+/* 답변중 표시 (답변중.fig 3:307) — 검색바 위 중앙, 프레임 기준 left 164 · top 547 · 32×19 */
+.bar .ingdots{position:absolute;left:164px;bottom:calc(100% + 2px);width:32px;height:19px;display:none;flex-direction:row;gap:4px;align-items:center;pointer-events:none}
+.bar.answering.writing:not(.paused) .ingdots{display:flex;animation:stopIn .25s cubic-bezier(.22,1,.36,1)}
+.bar .ingdots i{flex-shrink:0;border-radius:50%;animation:blink 1.2s infinite}
+.bar .ingdots i:nth-child(1){width:6px;height:6px;background:rgba(32,99,255,.3)}
+.bar .ingdots i:nth-child(2){width:8px;height:8px;background:rgba(32,99,255,.6);animation-delay:.2s}
+.bar .ingdots i:nth-child(3){width:10px;height:10px;background:rgb(0,119,245);animation-delay:.4s}
 
 /* ── intro (home.fig 1:50) ── */
 #pgIntro{overflow:hidden;background:rgb(238,243,247)}
@@ -723,6 +730,7 @@ img.limg.fig:hover{opacity:.85}
   </div>
 
   <div class="bar" id="bar">
+    <div class="ingdots" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="shell">
       <div class="glow"></div>
       <div class="grad"></div>
@@ -2866,7 +2874,7 @@ function show(screen){
   $('bgHome').classList.toggle('hide', screen!=='home');
   $('bgChat').classList.toggle('hide', screen!=='chat');
   $('bgIng').classList.toggle('hide', screen!=='chat');
-  if(screen!=='chat') setIng(false);
+  if(screen!=='chat'){ setIng(false); Array.prototype.forEach.call(document.querySelectorAll('#chatCon .row-bot'), function(r){ r._off = true; }); }
   $('bgKey').classList.toggle('hide', screen!=='key');
   var kset = screen==='key' && S.keyMode !== 'first';
   $('topbar').classList.toggle('hide', screen!=='chat' && !kset);
@@ -3486,6 +3494,17 @@ function scrollDown(){ if(S.hold || S.userScroll) return; var c=$('chatCon'); c.
     var top = c.scrollTop + a.getBoundingClientRect().top - c.getBoundingClientRect().top;
     var need = top + c.clientHeight - c.scrollHeight;
     if(need > 0) c.style.paddingBottom = (parseFloat(getComputedStyle(c).paddingBottom) || 0) + need + 'px';
+  }
+  /* 답변 버블이 276px보다 길어지면: 마지막 사용자 질문이 상단바 아래 24px에 닿는 순간 화면 고정 (그 전까지는 기존처럼 따라 내려감) */
+  var bots = c.querySelectorAll('.row-bot'), lb = bots[bots.length - 1];
+  /* 답변 중일 때만: 마지막 답변 뒤에 다른 내용(카테고리 소개·새 질문 등)이 붙으면 기존처럼 */
+  if(lb){ var nx = lb.nextElementSibling; while(nx && (nx.style.display === 'none' || !nx.offsetHeight)) nx = nx.nextElementSibling; if(nx || lb._off) lb = null; }
+  if(lb){
+    var uq = userAbove(lb);
+    /* 한 번 넘으면 그 답변이 끝날 때까지 고정 유지 (타이핑 중 높이가 276px 경계에서 흔들려 모드가 오가며 떨리는 문제 방지) */
+    /* 한 질문에 대한 답변 버블 전체 높이 (첫 버블 위 ~ 마지막 버블 아래, 버블 사이 여백 포함) */
+    if(!lb._big){ var bt = Infinity, bb2 = -Infinity; Array.prototype.forEach.call(lb.querySelectorAll('.card, .lcard, .bub-note'), function(b){ var r = b.getBoundingClientRect(); if(r.height){ bt = Math.min(bt, r.top); bb2 = Math.max(bb2, r.bottom); } }); if(bb2 - bt > 276) lb._big = true; }
+    if(lb._big && uq !== lb){ var st = Math.round(Math.min(c.scrollHeight - c.clientHeight, Math.max(0, rowTop(uq) - pinGap()))); if(Math.abs(c.scrollTop - st) >= 1) c.scrollTop = st; return; }
   }
   c.scrollTop = c.scrollHeight; }
 /* 답변 중 사용자가 직접 스크롤하면 자동 스크롤 멈춤 (새 질문을 보내면 다시 켬) */
@@ -4470,11 +4489,19 @@ document.addEventListener('click', function(e){
   function flush(){ var q = queue; queue = []; q.forEach(function(f){ try{ f(); }catch(e){ console.error(e); } }); }
   function cur(){ var rs = con.querySelectorAll(':scope > .row-bot'), r = rs[rs.length - 1]; var b = r && r.querySelector('.bot-body'); return b && b.querySelector('.bub-ing,.caret') ? b : null; }
   /* 정지/재생 버튼은 챗봇 화면에서 답변 중일 때만 (홈 등 다른 화면에선 숨김 · 정지 상태로 떠나면 그대로 멈춘 채 마무리) */
+  var offT = 0;
   function sync(){
     var chat = S.screen === 'chat';
     if(!chat && paused) finalize();
     bar.classList.toggle('paused', chat && !!paused);
-    bar.classList.toggle('answering', chat && (!!paused || !!cur()));
+    /* 답변 중 카드·문단 사이에 커서가 잠깐 사라져도 정지 버튼이 깜빡이지 않게: 켜기는 즉시, 끄기는 700ms 동안 계속 비어 있을 때만 */
+    var cb = cur(), on = chat && (!!paused || !!cb);
+    /* 검색바 위 점: 말풍선 세 점(로딩) 동안은 숨기고, 답변 텍스트 작성이 시작되면 표시 */
+    if(cb) bar.classList.toggle('writing', !cb.querySelector('.bub-ing'));
+    else if(!chat) bar.classList.remove('writing');
+    clearTimeout(offT);
+    if(on || !chat) bar.classList.toggle('answering', on);
+    else if(bar.classList.contains('answering')) offT = _st.call(window, function(){ if(!(S.screen === 'chat' && (paused || cur()))) bar.classList.remove('answering'); }, 700);
     btn.setAttribute('aria-label', '답변 중지'); btn.title = btn.getAttribute('aria-label');
   }
   function finalize(){ if(!paused) return; paused = null; flush(); }
